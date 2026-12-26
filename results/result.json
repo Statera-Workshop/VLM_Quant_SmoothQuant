@@ -1,0 +1,17 @@
+{
+ "name": "quant_smoothquant",
+ "group": "QUANT",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "closer to the unquantised model than plain rounding",
+ "metric": "KL to the unquantised model (lower is better)",
+ "value": 0.1226,
+ "chance": 1.6354,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.017,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:28",
+ "notes": "SmoothQuant (Xiao et al. 2023), own PyTorch code, alpha 0.5: 8-bit weights per channel and 8-bit activations with one static scale per layer input; Qwen/Qwen2.5-VL-3B-Instruct; reference = 8-bit weights and activations without smoothing; accuracy on 200 questions: unquantised 0.775, reference 0.575, method 0.770; model size 7.51 GB in 16 bit -> 4.74 GB (computed, image encoder and embeddings stay in 16 bit); seed 777"
+}
